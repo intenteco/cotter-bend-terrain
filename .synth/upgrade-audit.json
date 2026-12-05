@@ -1,0 +1,361 @@
+{
+  "slug": "cotter-bend-terrain",
+  "root_kind": "eco-intent",
+  "local_path": "C:\\github\\eco-intent\\cotter-bend-terrain",
+  "target_github_repo": "https://github.com/intenteco/cotter-bend-terrain",
+  "family_id": "corridor_geomorphic",
+  "batch_wave": "Wave 6 — Regional Corridor & Catchment Geomorphology",
+  "involves_human_beings": false,
+  "domain_boundary_flag": false,
+  "git": {
+    "initialized": true,
+    "commits": 0,
+    "remote_url": "",
+    "on_github_public": false,
+    "dirty_count": 8,
+    "dirty_sample": [
+      "?? .synth/",
+      "?? README.md",
+      "?? dist/",
+      "?? manifest.q42.yaml",
+      "?? ontology/",
+      "?? previews/",
+      "?? source/",
+      "?? synth.project.json"
+    ]
+  },
+  "webizen_website_consumers": [],
+  "deliverables": {
+    "manifest_q42_yaml": true,
+    "n3_count": 2,
+    "shacl_count": 0,
+    "shex_count": 0,
+    "hmc_count": 1,
+    "hmc_details": [
+      {
+        "file": "cotter-bend-terrain.hmc",
+        "bytes": 15710560,
+        "mib": 14.98,
+        "exceeds_cf_25mib": false,
+        "valid_qbdl": true,
+        "entry_count": 16,
+        "version": 1,
+        "flags": 1,
+        "index_bytes": 6496,
+        "crc32c_hex": "0x522b074e"
+      }
+    ],
+    "d10_top_count": 2,
+    "d10_details": [
+      {
+        "file": "cotter-bend-terrain-pbr.10d",
+        "bytes": 1976192,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 2,
+        "has_proc_18": true,
+        "vertices": 16379,
+        "triangles": 7554,
+        "bbox_min": [
+          -1650.0,
+          -35.0,
+          -1350.0
+        ],
+        "bbox_max": [
+          2550.0,
+          222.78,
+          1194.0
+        ],
+        "bbox_extents_m": [
+          4200.0,
+          257.78,
+          2544.0
+        ],
+        "bbox_diagonal_m": 4917.1523,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          450.0,
+          93.89,
+          -78.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "cotter-bend-terrain.10d",
+        "bytes": 1976192,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 2,
+        "has_proc_18": true,
+        "vertices": 16379,
+        "triangles": 7554,
+        "bbox_min": [
+          -1650.0,
+          -35.0,
+          -1350.0
+        ],
+        "bbox_max": [
+          2550.0,
+          222.78,
+          1194.0
+        ],
+        "bbox_extents_m": [
+          4200.0,
+          257.78,
+          2544.0
+        ],
+        "bbox_diagonal_m": 4917.1523,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          450.0,
+          93.89,
+          -78.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "lod_count": 3,
+    "q42_files": [
+      "boundary.q42",
+      "cotter-bend-terrain-gtop.q42",
+      "index.q42"
+    ],
+    "m64_count": 1,
+    "emf_count": 1,
+    "qac_count": 0,
+    "actuation_vibe": true,
+    "claims_dossier": false,
+    "synth_verify_outputs_status": "fail"
+  },
+  "vibe_metrics": {
+    "primary_vibe": "actuation.vibe",
+    "bytes": 951,
+    "invoke_count": 0,
+    "distinct_morphisms": []
+  },
+  "ontology_status": {
+    "has_strata_l0_l6": true,
+    "has_l6_quantum_physics": true,
+    "has_coordinates_10d": false,
+    "has_3_delivery_profiles": false,
+    "has_bom_components": false,
+    "has_ports": false,
+    "uses_owl": false,
+    "has_qudt": false,
+    "has_selfhood_agency": false,
+    "has_solid_exit_metadata": false,
+    "colab_high_ram_burst_candidate": true,
+    "recommended_lod_cloud_ontologies": [
+      {
+        "id": "bioportal-envo",
+        "name": "Environment Ontology",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 26584,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "geonames-semantic-web",
+        "name": "GeoNames Semantic Web",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 93896732,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "artxscienceinternational-wikidata",
+        "name": "Wikidata entry for Art × Science International",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 32,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "dbpedia",
+        "name": "DBpedia",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 9500000000,
+        "human": true,
+        "colab_burst": true
+      }
+    ]
+  },
+  "semantic_spatial_and_boundary_schema": {
+    "has_gtop_in_10d": false,
+    "is_terrain_or_hydrology_substrate": true,
+    "role_summary": "Primary Landscape / Corridor / Hydrological Substrate Twin — serves as the authoritative spatial boundary & horizon provider queried by all placed flora (root IK), vehicles (traction/grade), buildings (footings), and fauna (navigation/wading).",
+    "boundary_and_spatial_contracts": [
+      "**Vertical Stratigraphic & Hydrodynamic Horizons (`.m64` `M64StrataColumnRecord` + `M64PhaseJunctureRecord`):** per Hilbert DGGS cell `h_terrain(x,z)` + surface normal/slope, `h_water(x,z)` + flow vector/flood stage, and 6-layer SLGA soil horizons (`O/A/B/C` -> `saprolite` -> `h_bedrock(x,z)` + `phreatic_water_table_m`) queried by tree `SKL2` root-skeleton clamping and Bekker-Wong/Mohr-Coulomb tire contact (`couple_continuum_xpbd`).",
+      "**Horizontal Surface Regime & Corridor Zone Polygons (`GTOP` `0x0300` 2-cells + `synthesize_corridor_and_isogloss`):** typed semantic regions (`carriageway_lane`, `gravel_shoulder`, `drainage_swale`, `cut_fill_batter`, `footpath_trail`, `riparian_buffer`, `wading_ford_zone`, `civic_pad_clearing`, `conservation_exclusion_zone`).",
+      "**Topological Seam Links & NavMesh Portals (`filter_gpu_vbd_contact_and_seam_links` + `navigate_funnel_orca`):** 1-cell curb/bank/waterline/fence boundary seams, accessible grade portals (`<= 1:14`), vehicle turnout laybys, and wildlife crossing corridors.",
+      "**Situated Place-Time & Deontic Land-Care Predicates (`encode_spatial_predicates_and_situated_place_time` + `Rcc8ConfigurationShape`):** `RCC8` containment/adjacency (`NTPP`, `EC`, `PO`) + QUDT soil pH/moisture/bearing-capacity + SHACL excavation/clearing gates."
+    ],
+    "required_spatial_semantic_upgrade": "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting."
+  },
+  "responsive_ecology_botany_variants_and_foliage": {
+    "q42_interaction_vault": "dist/artefact.q42",
+    "has_responsive_n3_rules": false,
+    "responsive_environment_rules": [
+      "**Soil Compaction, Wheel Rutting & Footpath Desire-Line Evolution (`.m64` + `N3Logic`):** Accumulate pedestrian/fauna/4WD pass impulses per Hilbert cell (`sim_soil_compaction`), depressing `h_terrain(x,z)` ruts in wet clay/loam and attenuating groundcover vigor along heavily trafficked tracks.",
+      "**Hydrodynamic Wake, Fordability & Riparian Moisture Broadcast:** Couple wading/boat/vehicle water entry to `EulerianWavefieldRecord` Kelvin wakes and broadcast river stage + phreatic water-table shifts to adjacent riparian flora `taxon.q42` instances."
+    ],
+    "bookmarks_pinned_count": 0,
+    "has_cached_ala_gbif_json": false,
+    "has_taxonomic_backbone_iris": false,
+    "has_austraits_ala_in_ontology": false,
+    "online_dataset_sources": [],
+    "has_twin_family_variants": false,
+    "has_proc_section_18": true,
+    "uses_single_fixed_seed_bake": false,
+    "variant_and_cohort_specification": "Optional operational state / configuration variants via `IOVR` (`0x0302`) instance overrides (`new`, `weathered`, `deployed`, `stowed`).",
+    "foliage_and_terminal_branching_diagnosis": {
+      "applicable": false
+    },
+    "required_ecology_botany_foliage_upgrades": [
+      "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback)."
+    ]
+  },
+  "kinetics_triggers_macros_and_llm_prep": {
+    "current_skl_in_10d": true,
+    "current_eont_in_10d": true,
+    "current_mrp1_in_10d": false,
+    "actuation_vibe_status": "stub_only",
+    "actuation_vibe_bytes": 951,
+    "has_canonical_event_hooks": false,
+    "rigging_specification": "Continuous field & hydrodynamic surface manifold (`HOLO` `0x0306` `EulerianWavefieldRecord` + `.m64` strata): river surface wavefield advection, riffle foam mask, water-level stage height offset, and cut-and-fill batter drainage.",
+    "required_animation_clips": [
+      "baseflow_riffle_advection",
+      "storm_runoff_stage_rise",
+      "wind_ripple_shear"
+    ],
+    "required_triggers": [
+      "trigger.catchment_rainfall_pulse (upstream inflow m3/s -> raise river stage & update wading/fordability hazard)",
+      "trigger.vehicle_or_wader_water_entry (collider contact -> spawn ripple impulse & apply hydrodynamic drag/buoyancy)"
+    ],
+    "required_macros": [
+      "macro.flood_stage_progression: step hydrograph -> update `.m64` bank saturation -> trigger riparian tree hydraulic-lift response"
+    ],
+    "tiny_llm_preparation": {
+      "in_scope_now": "Preparation & deterministic interface sealing ONLY (tiny `.p64` model weights remain separate).",
+      "eont_section_17_required": true,
+      "ethogram_ai_tool_projection": "Invoke `qualia.twin.evaluate_ethogram_and_entity_affordance` with `export_ai_tools: true` so every `AffordanceBinaryRecord` (`action_id`, preconditions, state deltas, `animation_clip_id`) exports a deterministic tool/macro descriptor.",
+      "governed_decode_grammar": "Pin stable 64-bit `action_id` & `macro_id` symbols in `ontology/*.n3` so a future tiny `.p64` model (`infer.decode.governed_token_step`) selects only valid, grammar-constrained action/macro IDs — never raw joint floats.",
+      "compact_state_observation": "Expose `summarize_observation(instance_state_64)` in `source/actuation.vibe` emitting <= 16 named semantic slots (< 128 tokens) for tiny-LLM context windows.",
+      "shacl_deontic_firewall": "Gate every LLM-proposed trigger/macro through `shacl_credential_gate` + `deontic_govern` (`qualia-agency.shacl.ttl`) before `QualiaPortal` executes any `SKL2` motor or port mutation."
+    },
+    "required_behavior_upgrades": [
+      "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `951 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['baseflow_riffle_advection', 'storm_runoff_stage_rise', 'wind_ripple_shear']`.",
+      "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset."
+    ]
+  },
+  "required_updates": [
+    "**[DOM-AX-1 Natural Geomorphic Twin]** Keep in `eco-intent` (`intenteco`) as natural catchment landform/river twin and configure `origin` remote.",
+    "**[Compile `dist/taxon.q42`]** Compile N3Logic + SHACL ontology into `dist/taxon.q42`.",
+    "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting.",
+    "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback).",
+    "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `951 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['baseflow_riffle_advection', 'storm_runoff_stage_rise', 'wind_ripple_shear']`.",
+    "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset.",
+    "**[10D Coordinates]** Add `coordinates_10d: [q, v, w, x, y, z, t, alpha, mu, sigma]` in `manifest.q42.yaml`.",
+    "**[Three Delivery Profiles (`FILM` / `GAME` / `TOON`)]** Declare distinct `film`, `open_world_game`, and `cartoon` delivery profiles in `manifest.q42.yaml` (`ID-04`).",
+    "**[Hierarchical Component/Organ BOM]** Populate `components:` (for `poiesis`) or `organs:`/`anatomical_parts:` (for `intenteco`) with distinct part DIDs (`REQ-MADE-001`).",
+    "**[Author SHACL Shapes (`shapes.shacl.ttl`)]** Add closed-world SHACL validation shapes (`ontology/shapes.shacl.ttl`) enforcing QUDT bounds, BOM/organ completeness, and deontic constraints.",
+    "**[QUDT Physical Quantities]** Annotate mass, dimensions, density, modulus, power, and flow rates with `http://qudt.org/schema/qudt/` units.",
+    "**[Create & Push GitHub Repo]** Create `https://github.com/intenteco/cotter-bend-terrain` and push clean `main` commit (currently `0` local commits, `8` uncommitted paths)."
+  ],
+  "desirable_updates": [
+    "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",
+    "**[193-Row Deliverable Dossier (`dossier/claims.json`)]** Populate/refresh pinned catalogue `2026-10-24.2` deliverable ledger (`model-completion-claims.md`)."
+  ]
+}

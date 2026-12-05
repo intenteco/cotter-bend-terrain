@@ -1,0 +1,37 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  envo: "http://purl.obolibrary.org/obo/ENVO_"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/landscape/cotter-bend-terrain"
+"@type":
+  - "HypermediaAssetManifest"
+  - "ecopunk:LandscapeBoundaryTwin"
+schema_version: "yaml-ld-q42/v2"
+name: "cotter-bend-terrain"
+slug: "cotter-bend-terrain"
+title: "Cotter Bend Catchment Terrain & Subterranean Root-Boundary Datum"
+domain: "landscape"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+spatial_boundaries:
+  crs: "EPSG:7855 (GDA2020 / MGA Zone 55)"
+  origin_lat_lon_elev: [-35.324, 148.948, 532.0]
+  riparian_buffer_width_m: 35.0
+  soil_a_horizon_depth_m: 0.35
+  soil_b_horizon_depth_m: 1.85
+  weathered_saprolite_bedrock_depth_m: 4.80
+multiscale_strata:
+  L0_Continuum: "copernicus_dem_slga_regolith_bedrock_and_thalweg_m64"
+  L1_RigidArticulated: "gtop_spatial_boundary_zones_and_subterranean_root_clamp"
+  L2_SoftBodyFluid: "shallow_water_discharge_and_bank_erosion_morph"
+  L3_MolecularChemical: "alluvial_clay_cation_exchange_and_dissolved_oxygen"
+  L4_CellularBiological: "hyporheic_biofilm_and_rhizosphere_microbiome"
+  L5_EcologicalGeomorphic: "murrumbidgee_cotter_riparian_ecotone_zonation"
+  L6_QuantumPhysics: "telluric_streaming_potential_and_water_vibrational_absorption"

@@ -1,0 +1,19 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/landscape/cotter-bend-terrain>
+    a ecopunk:LandscapeBoundaryTwin ;
+    dct:title "Cotter Bend Catchment Terrain & Subterranean Root-Boundary Datum" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    ecopunk:riparianBufferWidthM "35.0"^^xsd:double ;
+    ecopunk:bedrockHorizonDepthM "4.8"^^xsd:double ;
+    qualia:stratumL0 "copernicus_dem_slga_regolith_bedrock_and_thalweg_m64" ;
+    qualia:stratumL1 "gtop_spatial_boundary_zones_and_subterranean_root_clamp" ;
+    qualia:stratumL2 "shallow_water_discharge_and_bank_erosion_morph" ;
+    qualia:stratumL3 "alluvial_clay_cation_exchange_and_dissolved_oxygen" ;
+    qualia:stratumL4 "hyporheic_biofilm_and_rhizosphere_microbiome" ;
+    qualia:stratumL5 "murrumbidgee_cotter_riparian_ecotone_zonation" ;
+    qualia:stratumL6QuantumPhysics "telluric_streaming_potential_and_water_vibrational_absorption" .

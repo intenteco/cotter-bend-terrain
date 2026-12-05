@@ -1,0 +1,23 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// Cotter Bend Catchment Terrain & Subterranean Root-Boundary Datum — Semantic Spatial Boundary Queries & Subterranean Root-Clamp Oracle
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn query_root_boundary(surface_y_m: f64, slope_rad: f64, dist_to_thalweg_m: f64) {
+    let alluvial_bonus = clamp(1.8 - dist_to_thalweg_m / 45.0, 0.0, 1.8);
+    let bedrock_depth_m = clamp(2.4 + alluvial_bonus - math.abs(slope_rad) * 1.6, 0.45, 6.5);
+    let water_table_y_m = surface_y_m - clamp(dist_to_thalweg_m * 0.08, 0.15, 5.5);
+    return {
+        max_root_y_m: surface_y_m - 0.02,
+        min_bedrock_y_m: surface_y_m - bedrock_depth_m,
+        water_table_y_m: water_table_y_m,
+        in_riparian_corridor: dist_to_thalweg_m < 35.0
+    };
+}
+
+let sample = query_root_boundary(534.2, 0.14, 18.0);

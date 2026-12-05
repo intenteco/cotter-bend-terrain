@@ -1,0 +1,4 @@
+.synth/secrets.json
+__pycache__/
+*.pyc
+target/
