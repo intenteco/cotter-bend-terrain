@@ -1,0 +1,205 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://ecopunk.org/entity/landscape/cotter-bend-terrain",
+  "slug": "cotter-bend-terrain",
+  "source_repo": "eco-intent",
+  "asset_class": "terrain_zone",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "aabb_max_m": [
+      0.5,
+      1.5,
+      0.5
+    ],
+    "bounding_sphere_m": 1.2,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/cotter-bend-terrain-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/cotter-bend-terrain.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "box",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "ballistic_raycast",
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=terrain_zone",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/cotter-bend-terrain-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "static",
+      "mass_kg": 25.0,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_terrain_zone",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent biosphere / commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "none",
+      "joint_count": 0,
+      "root_joint_index": 0
+    },
+    "ik_targets": [],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "rest",
+      "clips": {}
+    },
+    "not_applicable_reason": "Static asset_class=terrain_zone"
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trig_wake",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "proximity_alert"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "ecopunk:TraversableGround",
+        "max_concurrent": 64,
+        "preconditions": []
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "controller_vbc": "dist/cotter-bend-terrain-actuation.vbc",
+      "trust_principal": "SubscribedCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "none",
+      "traversal_cost_multiplier": 1.0
+    }
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/spectral-slice.png",
+      "normal": "dist/normal.png",
+      "orm": "dist/orm.png"
+    },
+    "overlay_receivers": {
+      "accepts_decals": true,
+      "blocks_precipitation": false
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.primary",
+          "entry": "dist/cotter-bend-terrain.qac",
+          "loudness_db_1m": 68.0
+        }
+      ],
+      "acoustic_material": {
+        "absorption": 0.42,
+        "transmission": 0.15,
+        "diffraction": 0.3
+      }
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/cotter-bend-terrain-field.emf",
+      "m64_entry": "dist/cotter-bend-terrain-strata.m64",
+      "scent_radius_m": 5.0
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "ecology_lifecycle": {
+      "activity_schedule": "always"
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "qecp_signature_alg": "ed25519+ml-dsa-87"
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/index.q42"
+    }
+  }
+}

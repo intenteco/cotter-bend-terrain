@@ -1,0 +1,44 @@
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+@prefix spc: <https://ecopunk.org/ontology/permissive-commons#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+# Cotter Bend Terrain — 4-profile Custodianship Charter
+# REQ-CIVICS-001: "civic" names a public institution of government.
+# "civics" names people-led practice. A model may depict either; the active
+# profile says which one applies. No profile places one person above another.
+
+<https://ecopunk.org/entity/taxa/cotter-bend-terrain> a charter:CustodialArtefact ;
+    dct:title "Cotter Bend Terrain" ;
+    charter:hasProfile <https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-natural-person> ,
+        <https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-community-steward> ,
+        <https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-public-institution> ,
+        <https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-permissive-commons> ;
+    charter:requirement <https://qualia.poiesis.org/req/REQ-CIVICS-001> ;
+    charter:epochValidFrom 2013 ;
+    charter:epochValidTo 2026 .
+
+<https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-natural-person> a charter:CustodianshipProfile ;
+    charter:profileIndex 1 ;
+    charter:holderClass charter:NaturalPerson ;
+    charter:protects charter:HumanDignity, charter:HumanAgency, charter:MoralRights, charter:Selfhood ;
+    charter:legalBasis "UDHR Article 27(2); ICESCR Article 15(1)(c)" ;
+    charter:note "Natural persons keep moral rights. This profile does not mint a personal identifier." .
+
+<https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-community-steward> a charter:CustodianshipProfile ;
+    charter:profileIndex 2 ;
+    charter:holderClass charter:CommunitySteward ;
+    charter:protects charter:Custodianship, spc:PermissiveCommons ;
+    charter:note "Showground trusts, campus communities, and local associations may steward this model." .
+
+<https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-public-institution> a charter:CustodianshipProfile ;
+    charter:profileIndex 3 ;
+    charter:holderClass charter:PublicInstitution ;
+    charter:civicVersusCivics "REQ-CIVICS-001" ;
+    charter:note "Government civic buildings stay distinct from people-led civics. Name the active reading in the story capsule." .
+
+<https://ecopunk.org/entity/taxa/cotter-bend-terrain#profile-permissive-commons> a charter:CustodianshipProfile ;
+    charter:profileIndex 4 ;
+    charter:holderClass spc:PermissiveCommons ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    charter:note "Public reuse under the Permissive Commons and CC BY-NC-ND 4.0. No residential coordinates." .
