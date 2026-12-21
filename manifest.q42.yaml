@@ -35,3 +35,13 @@ multiscale_strata:
   L4_CellularBiological: "hyporheic_biofilm_and_rhizosphere_microbiome"
   L5_EcologicalGeomorphic: "murrumbidgee_cotter_riparian_ecotone_zonation"
   L6_QuantumPhysics: "telluric_streaming_potential_and_water_vibrational_absorption"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:94b51ff6cbc7ab6988e174706f062cbed22520d9415257d6b263eb985ad1a4cb"
+  pre_upgrade_sha256: "94b51ff6cbc7ab6988e174706f062cbed22520d9415257d6b263eb985ad1a4cb"
