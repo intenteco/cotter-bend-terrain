@@ -1,15 +1,15 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
-@prefix rcc8: <https://qualiadb.org/ontology/rcc8#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
+@prefix rcc8: <https://ns.civics.au/qualiadb/ontology#rcc8#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/landscape/cotter-bend-terrain>
+<https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain>
     a ecopunk:LandscapeBoundaryTwin ;
-    ecopunk:hasSubterraneanHorizon <https://ecopunk.org/entity/landscape/cotter-bend-terrain#horizon_topsoil_A> , <https://ecopunk.org/entity/landscape/cotter-bend-terrain#horizon_subsoil_B> , <https://ecopunk.org/entity/landscape/cotter-bend-terrain#horizon_bedrock_R> ;
-    ecopunk:hasEcologicalZone <https://ecopunk.org/entity/landscape/cotter-bend-terrain#zone_in_channel_macrophyte> , <https://ecopunk.org/entity/landscape/cotter-bend-terrain#zone_riparian_gallery> , <https://ecopunk.org/entity/landscape/cotter-bend-terrain#zone_box_gum_woodland_slope> ;
-    rcc8:externallyConnected <https://ecopunk.org/entity/hydrology/cotter-bend-river> .
+    ecopunk:hasSubterraneanHorizon <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#horizon_topsoil_A> , <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#horizon_subsoil_B> , <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#horizon_bedrock_R> ;
+    ecopunk:hasEcologicalZone <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#zone_in_channel_macrophyte> , <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#zone_riparian_gallery> , <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain#zone_box_gum_woodland_slope> ;
+    rcc8:externallyConnected <https://ns.civics.au/eco-intent/entity/hydrology/cotter-bend-river> .
 
 {
-    ?flora ecopunk:plantedOnTerrain <https://ecopunk.org/entity/landscape/cotter-bend-terrain> ;
+    ?flora ecopunk:plantedOnTerrain <https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain> ;
            ecopunk:rootCollarElevationM ?ySurface .
 } => {
     ?flora ecopunk:maxRootVertexYM ?ySurface ;

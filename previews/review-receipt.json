@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1976192,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cotter-bend-terrain\\dist\\cotter-bend-terrain.10d",
+    "path": "\\/?/<workspace>/eco-intent/cotter-bend-terrain/dist/cotter-bend-terrain.10d",
     "sha256": "d08ad6b99c88d7207728ea260afa47a47b910ce00548f2e55abdc7c1a932fa93"
   },
   "textures": {

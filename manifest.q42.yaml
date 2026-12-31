@@ -1,47 +1,73 @@
----
-"@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
-  envo: "http://purl.obolibrary.org/obo/ENVO_"
-  dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/landscape/cotter-bend-terrain"
-"@type":
-  - "HypermediaAssetManifest"
-  - "ecopunk:LandscapeBoundaryTwin"
-schema_version: "yaml-ld-q42/v2"
-name: "cotter-bend-terrain"
-slug: "cotter-bend-terrain"
-title: "Cotter Bend Catchment Terrain & Subterranean Root-Boundary Datum"
-domain: "landscape"
-epistemic_zone: "empirical"
-embodiment_mode: "holographic_10d_v2"
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/schema/q42#
+  biosphere: https://ns.civics.au/biosphere#
+  cosmos: https://ns.civics.au/cosmos#
+  dct: http://purl.org/dc/terms/
+'@id': https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain
+'@type':
+- HypermediaAssetManifest
+- biosphere:LandscapeBoundaryTwin
+schema: yaml-ld-q42/v2
+name: cotter-bend-terrain
+slug: cotter-bend-terrain
+title: Cotter Bend Catchment Terrain
+domain: landscape
+epistemic_class: empirical
+embodiment_mode: holographic_10d_v2
 fiction: false
-quality_profile: "production16"
+quality_profile: production16
 export_ai_tools: true
-dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-spatial_boundaries:
-  crs: "EPSG:7855 (GDA2020 / MGA Zone 55)"
-  origin_lat_lon_elev: [-35.324, 148.948, 532.0]
-  riparian_buffer_width_m: 35.0
-  soil_a_horizon_depth_m: 0.35
-  soil_b_horizon_depth_m: 1.85
-  weathered_saprolite_bedrock_depth_m: 4.80
-multiscale_strata:
-  L0_Continuum: "copernicus_dem_slga_regolith_bedrock_and_thalweg_m64"
-  L1_RigidArticulated: "gtop_spatial_boundary_zones_and_subterranean_root_clamp"
-  L2_SoftBodyFluid: "shallow_water_discharge_and_bank_erosion_morph"
-  L3_MolecularChemical: "alluvial_clay_cation_exchange_and_dissolved_oxygen"
-  L4_CellularBiological: "hyporheic_biofilm_and_rhizosphere_microbiome"
-  L5_EcologicalGeomorphic: "murrumbidgee_cotter_riparian_ecotone_zonation"
-  L6_QuantumPhysics: "telluric_streaming_potential_and_water_vibrational_absorption"
+dct:creator: Timothy Charles Holborn
+dct:license: CC-BY-NC-ND-4.0
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+computational_strata:
+  L0_Continuum: continuous_dem_elevation_regolith_and_bedrock_m64
+  L1_RigidArticulated: static_rigid_terrain_tiles_and_root_clamp_bounds
+  L2_SoftBodyFluid: overland_runoff_infiltration_and_sediment_transport
+  L3_MolecularChemical: mineralogy_soil_cation_exchange_and_weathering
+  L4_CellularBiological: rhizosphere_microbiome_and_soil_organic_carbon
+  L5_EcologicalGeomorphic: catchment_landform_slope_aspect_and_biomes
+  L6_QuantumPhysics: spectral_brdf_reflectance_and_telluric_coupling
+human_rights_governance:
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
+  moral_rights_protected: true
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+artifacts:
+  hmc: dist/cotter-bend-terrain.hmc
+  primary_10d: dist/cotter-bend-terrain-pbr.10d
+  film_10d: dist/derivatives/cotter-bend-terrain-film-h5.10d
+  game_10d: dist/derivatives/cotter-bend-terrain-game-h4-slim.10d
+  cartoon_10d: dist/derivatives/cotter-bend-terrain-cartoon.10d
+  custodianship_n3: source/custodianship.n3
+  actuation_vibe: source/actuation.vibe
+spatial_boundaries:
+  aabb_min_m:
+  - -2100.0
+  - 16.6126
+  - -1272.0
+  aabb_max_m:
+  - 2100.0
+  - 226.955
+  - 1272.0
+  coordinate_frame: right_handed_y_up_meters
 provenance:
-  was_derived_from: "urn:sha256:94b51ff6cbc7ab6988e174706f062cbed22520d9415257d6b263eb985ad1a4cb"
-  pre_upgrade_sha256: "94b51ff6cbc7ab6988e174706f062cbed22520d9415257d6b263eb985ad1a4cb"
+  was_derived_from: 94b51ff6cbc7ab6988e174706f062cbed22520d9415257d6b263eb985ad1a4cb
+  w5_eco1_hmc_sha256: 53ed62f61a8c6392f60d64810acac6cee00a7b769ed0076d7a7dad12d7e6c5e4
+  earth_landmask_source: procedural_dem_or_existing_gis
+  watermarked_textures_removed: false
+maturity_tier: M1
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW

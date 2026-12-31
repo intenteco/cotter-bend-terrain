@@ -1,9 +1,9 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/landscape/cotter-bend-terrain>
+<https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain>
     a ecopunk:LandscapeBoundaryTwin ;
     dct:title "Cotter Bend Catchment Terrain & Subterranean Root-Boundary Datum" ;
     dct:creator "Timothy Charles Holborn" ;

@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `cotter-bend-terrain`
 
-- **Local Path:** `C:\github\eco-intent\cotter-bend-terrain`
+- **Local Path:** `<workspace>/eco-intent\cotter-bend-terrain`
 - **Target GitHub Repository:** `https://github.com/intenteco/cotter-bend-terrain` (**NOT ON GITHUB**)
 - **Asset Family:** `corridor_geomorphic`
 - **Assigned Execution Batch:** **Wave 6 — Regional Corridor & Catchment Geomorphology**
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `False` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`<workspace>/lod-cloud\lod-q42-ontology-index.jsonld`)
 - **`bioportal-envo`** (*Environment Ontology*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3)
 - **`geonames-semantic-web`** (*GeoNames Semantic Web*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL, **Colab High-RAM Burst**)
 - **`artxscienceinternational-wikidata`** (*Wikidata entry for Art × Science International*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL)

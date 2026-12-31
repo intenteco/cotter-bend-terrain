@@ -1,0 +1,21 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "cotter-bend-terrain",
+  "org": "eco-intent",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/cotter-bend-terrain-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/cotter-bend-terrain-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/cotter-bend-terrain-cartoon.10d",
+  "resolution": 1024,
+  "ktx2_keys": [
+    "textures/ktx2/090f26a12774f0ad7f68455784ad5cd9768b2ffa7a195a066dc35be5219c7202/rgba8.ktx2",
+    "textures/ktx2/feacef2f12565d4d6df09bb21c86a7b823219f24d03730a9d4e57c1995f51c67/rgba8.ktx2",
+    "textures/ktx2/e4100d6e7afe1cd69a42fed3af910d5ec1e7a7a82664c3813380563bad805be7/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/cotter-bend-terrain",
+  "png_textures": [
+    "dist/textures/090f26a12774f0ad7f68455784ad5cd9768b2ffa7a195a066dc35be5219c7202.png",
+    "dist/textures/feacef2f12565d4d6df09bb21c86a7b823219f24d03730a9d4e57c1995f51c67.png",
+    "dist/textures/e4100d6e7afe1cd69a42fed3af910d5ec1e7a7a82664c3813380563bad805be7.png"
+  ]
+}

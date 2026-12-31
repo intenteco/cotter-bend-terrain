@@ -1,0 +1,22 @@
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+@prefix ns: <https://ns.civics.au/qualiadb/core#> .
+@prefix hro: <https://ns.civics.au/human-rights-odrl#> .
+@prefix charter: <https://ns.civics.au/charter/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain>
+    a charter:CustodialArtefact ;
+    dct:title "Cotter Bend Catchment Terrain" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    hro:policyId "PC-PAYDOWN-1.0" ;
+    hro:humanRightsBasis "UDHR Article 27(2); ICESCR Article 15(1)(c)" ;
+    hro:protects "human rights, human dignity, human agency, moral and material interests of the author, sanctuary, selfhood" ;
+    hro:freeForNaturalPersons "true"^^xsd:boolean ;
+    hro:perpetualFeesProhibited "true"^^xsd:boolean ;
+    charter:custodialMode "Permissive Commons" ;
+    charter:domainClass "landscape" ;
+    charter:hasRiggingStatus "static_non_skeletal" ;
+    ns:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    ns:artApproval "PENDING_HUMAN_REVIEW" .

@@ -1,6 +1,6 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/taxa/cotter-bend-terrain> a eco:BiosphereEmbodiment ;
+<https://ns.civics.au/eco-intent/entity/taxa/cotter-bend-terrain> a eco:BiosphereEmbodiment ;
     dct:title "Cotter Bend Terrain" ;
     eco:groundContact "basal_datum_y_0" .

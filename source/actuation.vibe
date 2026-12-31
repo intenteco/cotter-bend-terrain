@@ -1,8 +1,8 @@
 import "vibe:0.1/math" as math;
 requires [capability("capability.invoke")];
 
-// cotter-bend-terrain runtime actuation (biosphere / flora)
-// Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+// cotter-bend-terrain geomorphic DEM & soil moisture actuation
+// Canonical entity: https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain
 
 pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
     if x < lo { return lo; }
@@ -10,60 +10,22 @@ pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
     return x;
 }
 
-pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
-    return {
-        entity_iri: "https://ecopunk.org/entity/taxa/cotter-bend-terrain",
-        domain: "biosphere",
-        grounded_datum_y_m: terrain_y,
-        mechanism_state: "rest_alert",
-        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
-        non_violent: true
-    };
+effect fn sample_terrain_surface(u: f64, v: f64, rainfall_mm_hr: f64) {
+    let cu = clamp(u, 0.0, 1.0);
+    let cv = clamp(v, 0.0, 1.0);
+    let rain = clamp(rainfall_mm_hr, 0.0, 150.0);
+    let wetness = clamp(0.18 + rain * 0.006, 0.05, 1.0);
+    return capability.invoke("geomorphic.sample_dem_and_soil", {
+        entity_iri: "https://ns.civics.au/eco-intent/entity/landscape/cotter-bend-terrain",
+        domain: "landscape",
+        u: cu,
+        v: cv,
+        elevation_min_m: 16.61,
+        elevation_max_m: 226.96,
+        soil_moisture_01: wetness,
+        erosion_susceptibility_01: clamp(wetness * 0.45, 0.0, 1.0),
+        human_review_status: "PENDING_HUMAN_REVIEW"
+    });
 }
 
-pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
-    let two_pi = 6.283185307179586;
-    let breath = 0.5 + 0.5 * math.sin(two_pi * 0.35 * time_s);
-    let sway = 0.04 * clamp(wind_ms, 0.0, 18.0) * math.sin(two_pi * 0.25 * time_s);
-    let gait = clamp(speed_ms / 1.5, 0.0, 1.0);
-    return {
-        morph_respiratory_or_service: breath,
-        morph_wind_or_suspension: sway,
-        clip_weight_rest: 1.0 - gait,
-        clip_weight_active: gait
-    };
-}
-
-pure fn on_trigger(trigger_id: f64, distance_m: f64) {
-    let proximity = if distance_m < 28.0 { 1.0 } else { 0.0 };
-    return {
-        trigger_id: trigger_id,
-        proximity_wake: proximity,
-        yield_or_open: proximity,
-        non_violent: true
-    };
-}
-
-pure fn on_macro(macro_id: f64, season_01: f64) {
-    return {
-        macro_id: macro_id,
-        season_01: clamp(season_01, 0.0, 1.0),
-        phenology_or_epoch_blend: clamp(season_01, 0.0, 1.0)
-    };
-}
-
-pure fn summarize_observation(satiety_or_load_01: f64, visitors: f64) {
-    return {
-        entity_iri: "https://ecopunk.org/entity/taxa/cotter-bend-terrain",
-        asset_class: "flora",
-        load_01: clamp(satiety_or_load_01, 0.0, 1.0),
-        visitor_count: visitors,
-        summary: "cotter-bend-terrain nominal; SKL2 rig, EONT triggers, and GTOP sockets addressable"
-    };
-}
-
-let sample_spawn = on_spawn(0.0, 2024.0);
-let sample_tick = on_tick(0.4, 1.2, 2.0);
-let sample_trigger = on_trigger(1.0, 12.0);
-let sample_macro = on_macro(1.0, 0.5);
-let sample_summary = summarize_observation(0.7, 1.0);
+let nominal_sample = sample_terrain_surface(0.5, 0.5, 4.0);
