@@ -1,0 +1,53 @@
+%YAML 1.2
+---
+'@context':
+  q42: https://qualia.io/ontology/q42#
+  synth: https://qualia.io/ontology/synth#
+  values: https://ns.webcivics.net/values/
+  spc: https://ns.webcivics.net/social-permissive-commons/
+'@id': https://ns.civics.au/entity/taxa/cotter-bend-terrain#realism-rig
+'@type': synth:RealismSceneRig
+schema: yaml-ld-q42/v2
+license_policy: PC-PAYDOWN-1.0
+maturity_tier: M1
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+rig:
+  schema: qualia.synth.auto-realism.rig/v1
+  archetype: rock_terrain
+  density_tier: H4
+  techniques_active: 36
+  color_pipeline: CIE 1931 XYZ -> Rec.2020 -> AgX (replaces ACES to avoid red->orange / blue->purple hue skew)
+  sun_elevation_deg: 24.0
+  sun_azimuth_deg: 218.0
+  sun_irradiance_w_m2: 960.0
+  shadow_cascades: 4
+  pcss_softness_rad: 0.0092
+  sky_ibl_intensity: 1.0
+  ggx_multiscatter_enabled: true
+  clustered_lights_max: 1024
+  ltc_area_lights_enabled: true
+  ddgi_probe_spacing_m: 1.0
+  ray_query_bvh_enabled: true
+  ssr_hiz_enabled: true
+  water_caustics_enabled: false
+  volumetric_fog_density: 0.0024
+  fog_anisotropy_g: 0.58
+  bloom_threshold_ev: 2.6
+  bloom_intensity: 0.05
+  wind_speed_m_s: 4.2
+  wind_couplings: 6
+  camera_projection: Hor+ 6-DOF Reverse-Z infinite
+  vertical_fov_deg: 46.0
+  exposure_ev100_target: 14.2
+  taa_catmull_rom_cas: true
+  blue_noise_dither: true
+  harding_flash_guard_hz_max: 3.0
+  wave_matter_preset: granite_rock
+  vibe_snippet: 'let rig = { archetype: "rock_terrain", tier: "H4", color: "XYZ->Rec2020->AgX", sun_elevation_deg: 24, shadow_cascades: 4, ddgi_spacing_m: 1, fog_density: 0.0024, wind_m_s: 4.2, ev100: 14.2, harding_max_hz: 3.0, mm64_preset: "granite_rock" };'
