@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1976192,
-    "path": "\\/?/<workspace>/eco-intent/cotter-bend-terrain/dist/cotter-bend-terrain.10d",
-    "sha256": "d08ad6b99c88d7207728ea260afa47a47b910ce00548f2e55abdc7c1a932fa93"
+    "bytes": 1977408,
+    "path": "\\\\?\\C:\\github\\eco-intent\\cotter-bend-terrain\\dist\\cotter-bend-terrain-pbr.10d",
+    "sha256": "564f312af67054f2d5b9833c4cf2adeb2bc8fc00c18be0b0c64a8160ea2b40f9"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/cotter-bend-terrain-pbr.10d",
+    "auto_discovered": false,
+    "hmc_path": "C:\\github\\eco-intent\\cotter-bend-terrain\\dist\\cotter-bend-terrain.hmc",
+    "hmc_sha256": "e8175ef3bd2eba5fa37b82b943c489079be784917591b988cfedc7dec864f550",
+    "requested": 3,
+    "resident": 3
   },
   "views": [
     {
-      "bytes": 344923,
+      "bytes": 4794287,
       "camera_distance_applied": 5000.0,
       "camera_distance_requested": 6938.53466796875,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +86,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "8028768fce5a103ba9be719ac536e8901cddcc6059c3328296c483c3d0a32e19",
+      "sha256": "e55542517211ab9a9291a140fb172cf3681b5ebbd8c9b9568e359f12056c2f2b",
       "width": 2048
     },
     {
-      "bytes": 198041,
+      "bytes": 4740476,
       "camera_distance_applied": 5000.0,
       "camera_distance_requested": 6938.53466796875,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +102,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "af755290f32b3fd56b8d3027319e6fcc1efec7ed7aad52806191674b8658ff25",
+      "sha256": "fc14e1284a9bd855dc20a37523b111d07b25dbaaca3d8d4522cc71be030d39ae",
       "width": 2048
     },
     {
-      "bytes": 185045,
+      "bytes": 4728155,
       "camera_distance_applied": 5000.0,
       "camera_distance_requested": 6938.53466796875,
       "camera_pitch": 0.11999999731779099,
@@ -113,7 +118,7 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c0d9967e497a3d82b00d713f85834cc2fb150f07be593b754b123e207bef23df",
+      "sha256": "1348ba39645d2e0f6e34915708db726ed927692eef7f85e2a35e6df88cb84407",
       "width": 2048
     }
   ]

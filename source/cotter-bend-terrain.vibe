@@ -11,7 +11,7 @@ let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {
     ]
 });
 let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
-    mesh: assembly.mesh, mode: "decimate", target_triangles: 5200, max_error: 0.5
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4000, max_error: 5.0
 });
 let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", { mesh: frame_mesh, iterations: 4 });
 let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", { mesh: frame_mesh, uvs: unwrapped.uvs });
@@ -141,5 +141,8 @@ let mut asset = { files: [
     { key: "cotter-bend-terrain-field.emf", resource: field_emf },
     { key: "turnaround.png", resource: assembly.turntable_png },
     { key: "blueprint.svg", resource: assembly.blueprint_svg },
+    { key: "surface-albedo.png", resource: surface_pbr_set.colour },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm },
     { key: "spectral-slice.png", resource: spectral_slice_png }
 ] };
